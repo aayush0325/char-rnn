@@ -1,0 +1,10 @@
+[project]
+name = "transformers"
+version = "0.1.0"
+description = "Character-level RNN language model from scratch in PyTorch, trained on Shekswess/technical-manuals"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.0.0",
+    "torch>=2.12.1",
+]
